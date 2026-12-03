@@ -1,0 +1,2 @@
+![](https://make.fun/badge/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08.svg)![](https://make.fun/badge/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08/muhammadaldy198/vibration-v4/rank.svg)![](https://make.fun/badge/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08/muhammadaldy198/vibration-v4/reward.svg)
+[make.fun](https://make.fun/bounty/u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08)
